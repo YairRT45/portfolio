@@ -47,5 +47,5 @@ Zacatecas, Mexico • (+52) 492-181-9531 • [ryrt32@gmail.com](mailto:ryrt32@gm
 
 ### EDUCATION & LANGUAGES
 
-* **B.S. in Software Engineering** — Universidad Autónoma de Zacatecas (UAZ) *(2022 – Present, Final Semester)*
+* **B.S. in Software Engineering** — Universidad Autónoma de Zacatecas (UAZ) *(2022 – 2026)*
 * **Languages:** Spanish (Native) • English (B1 – Intermediate: technical documentation reading and written communication).

@@ -47,5 +47,5 @@ Zacatecas, México • (+52) 492-181-9531 • [ryrt32@gmail.com](mailto:ryrt32@g
 
 ### EDUCACIÓN E IDIOMAS
 
-* **Ingeniería de Software** — Universidad Autónoma de Zacatecas (UAZ) *(2022 – Presente, Último semestre)*
+* **Ingeniería de Software** — Universidad Autónoma de Zacatecas (UAZ) *(2022 – 2026)*
 * **Idiomas:** Español (Nativo) • Inglés (B1 – Intermedio: lectura de documentación técnica y comunicación escrita).
