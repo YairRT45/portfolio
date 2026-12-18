@@ -1,5 +1,5 @@
 # RAMIRO YAIR ROMÁN TREJO
-**Junior Backend Developer (Python / Django)**  
+**Software Engineer | Backend Developer (Python / Django)**  
 Zacatecas, Mexico • (+52) 492-181-9531 • [ryrt32@gmail.com](mailto:ryrt32@gmail.com) • [roman-mx.tech](https://roman-mx.tech) • [github.com/YairRT45](https://github.com/YairRT45) • [linkedin.com/in/ramiro-yair-román-trejo](https://www.linkedin.com/in/ramiro-yair-rom%C3%A1n-trejo-1bb164383/)
 
 ---
